@@ -1,5 +1,5 @@
 {
-  "group": "Builds",
+  "group": "verified",
   "markers": {
     "1": {
       "label": "New Caprica",
@@ -344,6 +344,14 @@
       "y": "67.0",
       "z": "-115.5",
       "dial": "empirerose"
+    },
+    "44": {
+      "label": "Highacre",
+      "desc": "Created by GiantLion11. Dial created by Doozie",
+      "x": "-4599.5",
+      "y": "71.0",
+      "z": "-16664.5",
+      "dial": "highacre"
     },
     "45": {
       "label": "Chaotica",
@@ -1448,6 +1456,14 @@
       "y": "-27.0",
       "z": "338.5",
       "dial": "stronghold"
+    },
+    "183": {
+      "label": "Fallenstar End",
+      "desc": "",
+      "x": "4715.5",
+      "y": "33.0",
+      "z": "16613.5",
+      "dial": "fallenstarend"
     },
     "184": {
       "label": "Valley Of Stone",
@@ -5099,10 +5115,10 @@
     },
     "640": {
       "label": "oaktown",
-      "desc": "",
-      "x": "-19205.5",
-      "y": "86.0",
-      "z": "-7865.5",
+      "desc": "mewj13",
+      "x": "-19208.5",
+      "y": "87",
+      "z": "-7864.5",
       "dial": "oaktown"
     },
     "641": {
@@ -12700,9 +12716,9 @@
     "1590": {
       "label": "arctichome",
       "desc": "Arcticforever",
-      "x": "-12456.5",
+      "x": "-12763.5",
       "y": "73",
-      "z": "15451.5",
+      "z": "15623.5",
       "dial": "arctichome"
     },
     "1591": {
@@ -12722,20 +12738,124 @@
       "dial": "everest"
     },
     "1593": {
-      "label": "-4000",
-      "desc": "EntropyPI",
-      "x": "-4000.5",
-      "y": "83.0",
-      "z": "18289.5",
-      "dial": "-4000"
-    },
-    "1594": {
       "label": "Empyreum",
       "desc": "Maxer_Jax",
       "x": "-6186.5",
       "y": "70",
       "z": "-17071.5",
       "dial": "Empyreum"
+    },
+    "1594": {
+      "label": "alguem_aihhh",
+      "desc": "alguem_aihh",
+      "x": "5368.5",
+      "y": "-55",
+      "z": "-1474.5",
+      "dial": "alguem_aihhh"
+    },
+    "1595": {
+      "label": "Skytower",
+      "desc": "kazooie911",
+      "x": "-13858.5",
+      "y": "72",
+      "z": "-5892.5",
+      "dial": "Skytower"
+    },
+    "1596": {
+      "label": "jimplatform",
+      "desc": "anonumous_169",
+      "x": "-11640.5",
+      "y": "74",
+      "z": "-8980.5",
+      "dial": "jimplatform"
+    },
+    "1597": {
+      "label": "JordinNL",
+      "desc": "jordin_nl",
+      "x": "-11247.5",
+      "y": "65",
+      "z": "-9327.5",
+      "dial": "JordinNL"
+    },
+    "1598": {
+      "label": "tekhazza",
+      "desc": "tekhazza1809",
+      "x": "-13630.5",
+      "y": "69",
+      "z": "5123.5",
+      "dial": "tekhazza"
+    },
+    "1599": {
+      "label": "overgold",
+      "desc": "AbeLink64",
+      "x": "10273.5",
+      "y": "255",
+      "z": "-675.5",
+      "dial": "overgold"
+    },
+    "1600": {
+      "label": "cactus",
+      "desc": "AbeLink64",
+      "x": "11224.5",
+      "y": "-58",
+      "z": "-1065.5",
+      "dial": "cactus"
+    },
+    "1601": {
+      "label": "George",
+      "desc": "GeorgeThePierce",
+      "x": "-19983.5",
+      "y": "71",
+      "z": "-4465.5",
+      "dial": "George"
+    },
+    "1602": {
+      "label": "freeart",
+      "desc": "pigwin_",
+      "x": "-16289.5",
+      "y": "107",
+      "z": "-12760.5",
+      "dial": "freeart"
+    },
+    "1603": {
+      "label": "spy",
+      "desc": "BOXXYwhat",
+      "x": "-14621.5",
+      "y": "69",
+      "z": "-16189.5",
+      "dial": "spy"
+    },
+    "1604": {
+      "label": "Treehouse",
+      "desc": "TJayyRL",
+      "x": "-14607.5",
+      "y": "72",
+      "z": "-16135.5",
+      "dial": "Treehouse"
+    },
+    "1605": {
+      "label": "Water",
+      "desc": "DDM_Gamer",
+      "x": "-14762.5",
+      "y": "65",
+      "z": "-15941.5",
+      "dial": "Water"
+    },
+    "1606": {
+      "label": "-20k-20k",
+      "desc": "fa11en1eaves",
+      "x": "-19982.5",
+      "y": "123",
+      "z": "-19981.5",
+      "dial": "-20k-20k"
+    },
+    "1607": {
+      "label": "frosthold",
+      "desc": "StinkyBacon",
+      "x": "-14345.5",
+      "y": "68",
+      "z": "-5983.5",
+      "dial": "frosthold"
     }
   }
 }
